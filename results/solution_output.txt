@@ -1,0 +1,2 @@
+Shortest path: ['Warehouse', 'Hub_B', 'Customer_1', 'Customer_3']
+Total distance: 16
